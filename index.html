@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jackdaws — Support</title>
+<style>
+  :root { --bg:#0e1013; --card:#181c22; --line:#262b33; --text:#f2f4f8; --muted:#8b93a1; --accent:#6fb3ff; }
+  @media (prefers-color-scheme: light) {
+    :root { --bg:#eef1f7; --card:#fff; --line:#dfe3ee; --text:#171a23; --muted:#5b6273; --accent:#1f6fd6; }
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; min-height:100vh; background:var(--bg); color:var(--text);
+    font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+    display:flex; justify-content:center; padding:40px 18px; }
+  main { width:100%; max-width:560px; }
+  h1 { font-size:28px; letter-spacing:-.02em; margin:0 0 4px; }
+  .sub { color:var(--muted); margin:0 0 28px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px;
+    padding:18px 20px; margin-bottom:14px; }
+  h2 { font-size:17px; margin:0 0 8px; }
+  p { margin:0 0 10px; color:var(--muted); }
+  p:last-child { margin-bottom:0; }
+  a { color:var(--accent); text-decoration:none; }
+  .bird { font-size:44px; margin-bottom:10px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="bird">🐦‍⬛</div>
+  <h1>Jackdaws</h1>
+  <p class="sub">Share-sheet capture for your own knowledge base</p>
+
+  <div class="card">
+    <h2>What it does</h2>
+    <p>Jackdaws adds itself to the iOS share sheet. Share a link, text, screenshot or
+    file from any app and it is sent to a server you run yourself, where your own
+    tooling can archive, transcribe and index it. If the send fails, the capture waits
+    safely in an on-device outbox until it goes through.</p>
+  </div>
+
+  <div class="card">
+    <h2>Requirements</h2>
+    <p>Jackdaws is a client for a self-hosted backend: it needs a server address and an
+    access token, both entered once in the app's Settings. Without a server, captures
+    simply queue on the device.</p>
+  </div>
+
+  <div class="card">
+    <h2>Support</h2>
+    <p>Questions, problems or feedback: email
+    <a href="mailto:yannick.o.leroy@gmail.com">yannick.o.leroy@gmail.com</a>.</p>
+    <p>See also the <a href="privacy.html">privacy policy</a>.</p>
+  </div>
+</main>
+</body>
+</html>
